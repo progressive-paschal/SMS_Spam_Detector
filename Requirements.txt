@@ -2,4 +2,4 @@ joblib
 streamlit
 pandas
 scikit-learn
-numPY
+numpy
