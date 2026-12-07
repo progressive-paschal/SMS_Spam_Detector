@@ -185,7 +185,7 @@ AI and Machine Learning Trainee
 
 GitHub: https://github.com/progressive-paschal
 
-Repository link: https://github.com/progressive-paschal/SMS_Spam_Detector
+Project Repository: https://github.com/progressive-paschal/SMS_Spam_Detector
 
 # Project Information
 
