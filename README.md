@@ -1,4 +1,4 @@
-SMS Spam Detection System
+# SMS Spam Detection System
 Machine Learning | Natural Language Processing (NLP) | Python | Streamlit
 
 A Machine Learning-powered web application that detects whether an SMS message is Spam or Ham (Legitimate) using Natural Language Processing (NLP) and a trained classification model.
@@ -18,7 +18,7 @@ Project Objectives
     Build an interactive web application using Streamlit.
     Display prediction results and confidence scores.
 
-Technologies and Libraries
+# Technologies and Libraries
 
 The project uses the following technologies:
 Technology	Purpose
@@ -43,7 +43,7 @@ SMS-Spam-Detector/
 │
 └── .devcontainer/
 
-How the System Works
+# How the System Works
 
 The SMS Spam Detection System follows these steps:
 
@@ -54,7 +54,7 @@ The SMS Spam Detection System follows these steps:
     Classification: The message is classified as Spam or Ham.
     Probability Display: The application displays prediction confidence and spam probability.
 
-Application Features
+# Application Features
 
     Interactive SMS message input.
     Automatic text preprocessing.
@@ -64,7 +64,7 @@ Application Features
     Visual probability indicator.
     User-friendly Streamlit interface.
 
-Installation and Setup
+# Installation and Setup
 
 Follow these steps to run the project on your computer.
 Step 1: Clone the Repository
